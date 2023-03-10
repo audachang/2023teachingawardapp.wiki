@@ -11,6 +11,7 @@
 
 ## 學生參加學習相關活動獲獎紀錄
 * 林美靜、田昕平(2019)。成績退學制度對學習行為與成效之影響。[國立中央大學校務研究辦公室校務研究海報競賽第一名](https://ir.ncu.edu.tw/index.php/zh/latest-news/340-2019-11-20)。([海報pdf下載](https://ir.ncu.edu.tw/images/2019%E6%B5%B7%E5%A0%B1%E7%AB%B6%E8%B3%BD/3.ACL.2019.pdf))
+![林美靜(右三)與田昕平(右二)自校務研究辦公室主任蘇木春(左三)手中接下第一名獎牌](https://ir.ncu.edu.tw/images/IMG_0115.JPG)
 
 
 
