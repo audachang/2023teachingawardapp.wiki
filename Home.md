@@ -1,5 +1,7 @@
 ## 講授課程內容連結
-
+* [《電腦硬體與程式語言在行為科學實驗與大數據分析之應用》歷年課程大綱](https://is.gd/xjJzq0)
+* [《生物統計學》歷年課程大綱](https://github.com/audachang/2023teachingawardapp/tree/main/syllabus/Biostatistics)
+* [《實驗方法與資料分析》歷年課程大綱](https://github.com/audachang/2023teachingawardapp/tree/main/syllabus/Experimental%20Methods%20%26%20Data%20Analysis)
 
 ## 課程活動相關影音資料
 1. [2016-2020年間實驗設計與資料分析學生報告錄影](https://www.youtube.com/playlist?list=PLh-kuEEWudCTYjcH73cuJWYNfIBevOpvS)
