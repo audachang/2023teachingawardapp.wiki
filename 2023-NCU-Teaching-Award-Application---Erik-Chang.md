@@ -8,7 +8,8 @@
 2. [上課照片集錦](https://annechang.smugmug.com/For-Sharing/Photos-videos-in-class-)
 
 
-## [109學年度教學實踐研究計畫：以學科概念之高維度語意空間結構演變量測經濟學的學習成效](https://tpr.moe.edu.tw/plan/result?startYear=109&endYear=109&type=%E5%95%86%E6%A5%AD%E5%8F%8A%E7%AE%A1%E7%90%86&period=1&schoolType=%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%B8&school=%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8&keyword=) ([成果報告pdf下載](https://github.com/audachang/2023teachingawardapp/blob/main/projects/%E6%88%90%E6%9E%9C-%E4%BB%A5%E5%AD%B8%E7%A7%91%E6%A6%82%E5%BF%B5%E4%B9%8B%E9%AB%98%E7%B6%AD%E5%BA%A6%E8%AA%9E%E6%84%8F%E7%A9%BA%E9%96%93%E7%B5%90%E6%A7%8B%E6%BC%94%E8%AE%8A%E9%87%8F%E6%B8%AC%E7%B6%93%E6%BF%9F%E5%AD%B8%E7%9A%84%E5%AD%B8%E7%BF%92%E6%88%90%E6%95%88.pdf))
+## 教育部教學實踐研究計畫
+* [以學科概念之高維度語意空間結構演變量測經濟學的學習成效(鄭保志、張智宏；109學年度)](https://tpr.moe.edu.tw/plan/result?startYear=109&endYear=109&type=%E5%95%86%E6%A5%AD%E5%8F%8A%E7%AE%A1%E7%90%86&period=1&schoolType=%E5%85%AC%E7%AB%8B%E5%A4%A7%E5%AD%B8&school=%E5%9C%8B%E7%AB%8B%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8&keyword=) ([成果報告pdf下載](https://github.com/audachang/2023teachingawardapp/blob/main/projects/%E6%88%90%E6%9E%9C-%E4%BB%A5%E5%AD%B8%E7%A7%91%E6%A6%82%E5%BF%B5%E4%B9%8B%E9%AB%98%E7%B6%AD%E5%BA%A6%E8%AA%9E%E6%84%8F%E7%A9%BA%E9%96%93%E7%B5%90%E6%A7%8B%E6%BC%94%E8%AE%8A%E9%87%8F%E6%B8%AC%E7%B6%93%E6%BF%9F%E5%AD%B8%E7%9A%84%E5%AD%B8%E7%BF%92%E6%88%90%E6%95%88.pdf))
 
 
 ## 學生參加學習相關活動獲獎紀錄
